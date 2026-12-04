@@ -1,3 +1,4 @@
+<img width="1602" height="873" alt="Screenshot 2026-12-03 103319" src="https://github.com/user-attachments/assets/5b4d0a15-b773-4f98-a14e-f8a628c67097" />
 out put:
 https://github.com/user-attachments/assets/d4db549c-c77d-4b30-b228-a583c082691
 
