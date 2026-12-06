@@ -1,3 +1,14 @@
+
+
+
+demo :https://studentmarksmanegment-production-8dcf0ad1.up.railway.app/
+
+
+
+
+
+
+
 <img width="1843" height="878" alt="Screenshot 2026-12-03 103409" src="https://github.com/user-attachments/assets/3906fd47-d292-46ef-aecd-975f479c4acf" />
 <img width="1602" height="873" alt="Screenshot 2026-12-03 103319" src="https://github.com/user-attachments/assets/5b4d0a15-b773-4f98-a14e-f8a628c67097" />
 out put:
