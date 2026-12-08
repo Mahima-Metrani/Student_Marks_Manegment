@@ -9,16 +9,14 @@ demo :https://studentmarksmanegment-production-8dcf0ad1.up.railway.app/
 
 
 
-<img width="1843" height="878" alt="Screenshot 2026-12-03 103409" src="https://github.com/user-attachments/assets/3906fd47-d292-46ef-aecd-975f479c4acf" />
-<img width="1602" height="873" alt="Screenshot 2026-12-03 103319" src="https://github.com/user-attachments/assets/5b4d0a15-b773-4f98-a14e-f8a628c67097" />
-out put:
-https://github.com/user-attachments/assets/d4db549c-c77d-4b30-b228-a583c082691
-
-<img width="1281" height="917" alt="Screenshot 2026-12-02 220226" src="https://github.com/user-attachments/assets/fca23197-4ce3-4d89-bbcd-928e0c5e62c7" />
 
 
-
-
+<img width="1862" height="876" alt="p5" src="https://github.com/user-attachments/assets/86352aee-0d4c-4665-b895-138ef22aced9" />
+<img width="1862" height="867" alt="pink" src="https://github.com/user-attachments/assets/54752e9e-d8ce-4ba3-9351-41b6e0773234" />
+<img width="1872" height="866" alt="p4" src="https://github.com/user-attachments/assets/a0b212ca-be99-465d-aa10-498d8ccc920d" />
+<img width="1907" height="885" alt="p3" src="https://github.com/user-attachments/assets/978daca5-7bd9-4154-bfbf-a88cefabeb88" />
+<img width="1906" height="872" alt="p2" src="https://github.com/user-attachments/assets/a1c18afe-94ee-4b30-b5da-dadbd9767d54" />
+<img width="1896" height="867" alt="p1" src="https://github.com/user-attachments/assets/22748d1f-74a9-4782-9e85-dc88429d4d81" />
 
 
 
@@ -27,8 +25,7 @@ https://github.com/user-attachments/assets/d4db549c-c77d-4b30-b228-a583c082691
 
 
 
-<https://github.com/user-attachments/assets/1ea75d48-7411-427f-bb63-5556aef2a310
-<img width="1406" height="901" alt="Screenshot 2026-12-03 102847" src="https://github.com/user-attachments/assets/c2d91970-dd4e-46ea-8127-3d8f15871790" />
+
 
 
 
